@@ -1,0 +1,63 @@
+{
+  "contexto": {
+    "sector_industria": "",
+    "anios_operacion": 0,
+    "sucursales_plantas": 1,
+    "certificaciones": []
+  },
+  "marca_reputacion": {
+    "marca_registrada": false,
+    "uso_continuo_marca": false,
+    "evidencias": []
+  },
+  "relacion_clientes": {
+    "base_clientes_activa": false,
+    "retencion_3y": 0,
+    "convenios_empleadores": []
+  },
+  "propiedad_intelectual": {
+    "software_propio": false,
+    "material_didactico_propio": false,
+    "registros": []
+  },
+  "tecnologia_datos": {
+    "plataforma_lms": false,
+    "base_datos_historica": false,
+    "herramientas_analitica": []
+  },
+  "capital_humano": {
+    "empleados_clave_contrato": false,
+    "manuales_procesos": false,
+    "capacitacion_anual": false
+  },
+  "finanzas": {
+    "revenue_last_3y": [
+      {
+        "year": 0,
+        "value": 0
+      },
+      {
+        "year": 0,
+        "value": 0
+      },
+      {
+        "year": 0,
+        "value": 0
+      }
+    ],
+    "ebitda_last_3y": [
+      {
+        "year": 0,
+        "value": 0
+      },
+      {
+        "year": 0,
+        "value": 0
+      },
+      {
+        "year": 0,
+        "value": 0
+      }
+    ]
+  }
+}

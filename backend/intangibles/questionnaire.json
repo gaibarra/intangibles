@@ -1,0 +1,103 @@
+{
+  "title": "Cuestionario de Activos Intangibles",
+  "version": "1.0",
+  "type": "object",
+  "required": [
+    "contexto",
+    "marca_reputacion",
+    "relacion_clientes",
+    "propiedad_intelectual",
+    "tecnologia_datos",
+    "capital_humano",
+    "finanzas"
+  ],
+  "properties": {
+    "contexto": {
+      "type": "object",
+      "required": ["sector_industria", "anios_operacion", "sucursales_plantas"],
+      "properties": {
+        "sector_industria": {"type": "string", "minLength": 1},
+        "anios_operacion": {"type": "integer", "minimum": 0},
+        "sucursales_plantas": {"type": "integer", "minimum": 1},
+        "certificaciones": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "marca_reputacion": {
+      "type": "object",
+      "required": ["marca_registrada", "uso_continuo_marca"],
+      "properties": {
+        "marca_registrada": {"type": "boolean"},
+        "uso_continuo_marca": {"type": "boolean"},
+        "evidencias": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "relacion_clientes": {
+      "type": "object",
+      "required": ["base_clientes_activa", "retencion_3y"],
+      "properties": {
+        "base_clientes_activa": {"type": "boolean"},
+        "retencion_3y": {"type": "number", "minimum": 0, "maximum": 100},
+        "convenios_empleadores": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "propiedad_intelectual": {
+      "type": "object",
+      "required": ["software_propio", "material_didactico_propio"],
+      "properties": {
+        "software_propio": {"type": "boolean"},
+        "material_didactico_propio": {"type": "boolean"},
+        "registros": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "tecnologia_datos": {
+      "type": "object",
+      "required": ["plataforma_lms", "base_datos_historica"],
+      "properties": {
+        "plataforma_lms": {"type": "boolean"},
+        "base_datos_historica": {"type": "boolean"},
+        "herramientas_analitica": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "capital_humano": {
+      "type": "object",
+      "required": ["empleados_clave_contrato", "manuales_procesos"],
+      "properties": {
+        "empleados_clave_contrato": {"type": "boolean"},
+        "manuales_procesos": {"type": "boolean"},
+        "capacitacion_anual": {"type": "boolean"}
+      }
+    },
+    "finanzas": {
+      "type": "object",
+      "required": ["revenue_last_3y", "ebitda_last_3y"],
+      "properties": {
+        "revenue_last_3y": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "required": ["year", "value"],
+            "properties": {
+              "year": {"type": "integer"},
+              "value": {"type": "number"}
+            }
+          }
+        },
+        "ebitda_last_3y": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "required": ["year", "value"],
+            "properties": {
+              "year": {"type": "integer"},
+              "value": {"type": "number"}
+            }
+          }
+        }
+      }
+    }
+  }
+}
